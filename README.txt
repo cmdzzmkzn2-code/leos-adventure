@@ -8,3 +8,5 @@ Yayinlama:
 5. Paylas > Ana Ekrana Ekle > Ekle.
 
 Not: PWA ve cevrimdisi destek HTTPS veya localhost gerektirir.
+
+GitHub Pages deployment uses GitHub Actions.
